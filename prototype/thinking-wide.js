@@ -532,6 +532,9 @@
             currentQuestion = 0;
             userAnswers = [];
             showSection('quizSection');
+            setTimeout(() => {
+                document.getElementById('quizSection').scrollIntoView({ behavior: 'smooth' });
+            }, 100);
             renderQuestion();
         }
 
