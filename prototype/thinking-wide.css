@@ -18,7 +18,13 @@
  }
 
 header {
-  background: linear-gradient(to bottom, #0b0b2b, #1b2735 70%, #090a0f);
+  background-image:   linear-gradient(
+    rgba(23, 76, 97, 0.45),
+    rgba(23, 76, 97, 0.45)
+  ),url(assets/Careers3.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
   color: white;
   position: relative;
   overflow: hidden;
