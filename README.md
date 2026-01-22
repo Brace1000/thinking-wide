@@ -23,11 +23,33 @@ A simple, free, and accessible web application that:
 *   `documentation/` - Detailed problem statement, solution overview, and AI logs.
 *   `presentation/` - Project presentation slides.
 
+## 📥 How to Clone the Reposit4.  Click "Start Career Quiz" to experience the user journey.
+ory
+
+Open your terminal and run:
+
+git clone https://github.com/Brace1000/thinking-wide.git
+
+hen navigate into the project folder:
+
+cd thinking-wide
+
 ##  How to Run
 1.  Clone this repository.
 2.  Navigate to the `prototype` folder.
 3.  Open `thinking-wide.html` in any modern web browser and open with live server.
-4.  Click "Start Career Quiz" to experience the user journey.
+
+
+## 🚀 Usage
+
+Click “Start Career Quiz”
+
+Answer the quiz questions
+
+Receive career suggestions and learning paths
+
+Explore recommended resources
+
 
 ## AI Collaboration
 We utilized AI tools throughout our development process:
@@ -35,9 +57,14 @@ We utilized AI tools throughout our development process:
 *   **Gemini Code Assist:** Used for code review and debugging the JavaScript logic.
 *   **Perplexity:** Used to research current youth unemployment statistics.
 
-*Built with  by the Thinking Wide Team*
-- hanapiko
-- aokingo
-- booiko
-- joseowino
+👥 Team – Thinking Wide
 
+Built with ❤️ by the Thinking Wide Team:
+
+- hanapiko
+
+- aokingo
+
+- booiko
+
+- joseowino
