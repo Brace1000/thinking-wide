@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Acme Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" type="text/css" href="thinking-wide.css">
+
+  <title>PathFinder AI - Career Discovery</title>
+</head>
+
+
+<body>
+
+  <header>
+    <div class="stars"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="hero">
+      <div class="hero-text">
+        <h1>PathFinder AI</h1>
+        <p class="subtitle">Discover Your Perfect Career Path in Minutes</p>
+        <button class="btn" onclick="startQuiz()">Start Career Quiz</button>
+        <button class="btn btn-secondary" onclick="showCareers()">Browse Careers</button>
+      </div>
+
+      <div class="hero-image">
+      </div>
+    </div>
+  </header>
+
+
+  <div class="container">
+    <!-- Home Section -->
+    <div id="homeSection" class="section">
+      <!-- About PathFinder AI -->
+      <div class="info-section animate-fade">
+        <h2> What is PathFinder AI?</h2>
+        <p>
+          PathFinder AI is a <strong>free career discovery platform</strong> designed to help students and fresh
+          graduates
+          find their perfect career path. We understand that choosing a career can be overwhelming, so we've made it
+          simple, guided, and personalized just for you.
+        </p>
+      </div>
+
+      <!-- Problem & Solution -->
+      <div class="problem-solution animate-fade">
+        <div class="problem-box">
+          <h3>❌ The Problem We Solve</h3>
+          <ul style="line-height: 2;">
+            <li>High youth unemployment rates</li>
+            <li>Confusion about career choices</li>
+            <li>Mismatch between skills and jobs</li>
+            <li>Wasted time learning irrelevant skills</li>
+            <li>Lack of career guidance</li>
+            <li>Expensive career counseling</li>
+          </ul>
+        </div>
+        <div class="solution-box">
+          <h3>✅ Our Solution</h3>
+          <ul style="line-height: 2;">
+            <li>Personalized career recommendations</li>
+            <li>Simple 5-minute quiz</li>
+            <li>Real job market insights</li>
+            <li>Clear learning roadmaps</li>
+            <li>100% free resources</li>
+            <li>No signup required</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Statistics -->
+      <div class="stats-grid animate-fade">
+        <div class="stat-box">
+          <div class="stat-number">8+</div>
+          <div class="stat-label">Career Paths</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">5 min</div>
+          <div class="stat-label">Quick Quiz</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Free Forever</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Signup Required</div>
+        </div>
+      </div>
+
+      <!-- Features -->
+      <h2 style="margin: 40px 0 20px 0; text-align: center; color: #667eea;">Why Choose PathFinder AI?</h2>
+      <div class="grid animate-fade">
+        <div class="feature-box">
+          <h3>🎯 Personalized Guidance</h3>
+          <p>Our smart quiz understands your unique interests, strengths, and goals to recommend careers that truly fit
+            you.</p>
+        </div>
+        <div class="feature-box">
+          <h3>🗺️ Clear Roadmaps</h3>
+          <p>Get step-by-step learning paths showing exactly what skills to build first, second, and beyond.</p>
+        </div>
+        <div class="feature-box">
+          <h3>📚 Free Resources</h3>
+          <p>Access curated links to free courses, tutorials, and learning materials from trusted platforms.</p>
+        </div>
+        <div class="feature-box">
+          <h3>⚡ Start Fast</h3>
+          <p>No registration, no payment, no hassle. Just click and start discovering your career path right away.</p>
+        </div>
+        <div class="feature-box">
+          <h3>🌍 Real Job Market</h3>
+          <p>Careers based on actual demand and opportunities in today's job market.</p>
+        </div>
+        <div class="feature-box">
+          <h3>💪 Build Confidence</h3>
+          <p>Clear guidance reduces pressure and confusion, helping you make informed decisions with confidence.</p>
+        </div>
+      </div>
+
+      <!-- How It Works -->
+      <div style="margin: 50px 0;">
+        <h2 style="text-align: center; color: #667eea; margin-bottom: 30px;">How It Works</h2>
+        <div class="grid">
+          <div style="text-align: center; padding: 20px;">
+            <div style="font-size: 3rem; margin-bottom: 15px;">1️⃣</div>
+            <h3 style="color: #667eea; margin-bottom: 10px;">Take the Quiz</h3>
+            <p>Answer 5 simple questions about your interests, skills, and preferences.</p>
+          </div>
+          <div style="text-align: center; padding: 20px;">
+            <div style="font-size: 3rem; margin-bottom: 15px;">2️⃣</div>
+            <h3 style="color: #667eea; margin-bottom: 10px;">Get Matches</h3>
+            <p>Receive your top 3 personalized career recommendations with match scores.</p>
+          </div>
+          <div style="text-align: center; padding: 20px;">
+            <div style="font-size: 3rem; margin-bottom: 15px;">3️⃣</div>
+            <h3 style="color: #667eea; margin-bottom: 10px;">Start Learning</h3>
+            <p>Explore detailed career info, skills needed, and free learning resources.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-box animate-fade">
+        <h2>Ready to Discover Your Perfect Career?</h2>
+        <p>Join thousands of students who've found clarity and direction with PathFinder AI</p>
+        <button class="btn" onclick="startQuiz()" style="font-size: 1.2rem; padding: 15px 40px;">
+          Start Your Career Quiz Now
+        </button>
+      </div>
+    </div>
+
+    <!-- Quiz Section -->
+    <div id="quizSection" class="section hidden">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressBar" style="width: 0%"></div>
+      </div>
+      <p style="text-align: center; margin-bottom: 20px;">
+        Question <span id="currentQ">1</span> of <span id="totalQ">5</span>
+      </p>
+      <div id="quizContent"></div>
+      <div style="text-align: center; margin-top: 30px;">
+        <button class="btn" onclick="nextQuestion()">Next Question</button>
+      </div>
+    </div>
+
+    <!-- Results Section -->
+    <div id="resultsSection" class="section hidden">
+      <h2>Your Top Career Matches</h2>
+      <div id="resultsContent"></div>
+      <div style="text-align: center; margin-top: 30px;">
+        <button class="btn" onclick="startQuiz()">Retake Quiz</button>
+        <button class="btn btn-secondary" onclick="showCareers()">View All Careers</button>
+      </div>
+    </div>
+
+    <!-- Careers Section -->
+    <div id="careersSection" class="section hidden">
+      <h2>Explore Career Paths</h2>
+      <div id="careersContent" class="grid"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 PathFinder AI - Empowering youth to discover meaningful careers</p>
+  </footer>
+
+  <!-- Career Detail Modal -->
+  <div id="careerModal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeCareerModal()">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="thinking-wide.js">   </script>
+</body>
+
+</html>
